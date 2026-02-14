@@ -1,0 +1,58 @@
+<HTML>
+<HEAD>
+</HEAD>
+<TITLE> Practical No.3
+</TITLE>
+<BODY>
+<OL TYPE="i"> SUBJECTS:
+     <LI>SCIENCE</LI>
+               <OL>
+                     <LI>PHYSICS </LI>
+                     <LI>CHEMISTRY</LI>
+                     <LI>BIOLOGY</LI>
+                </OL>
+     <LI>MATHS </LI>
+     <LI>ENGLISH</LI>
+     <LI>COMPUTER</LI>
+</OL>
+
+<UL TYPE="CIRCLE"> STATIONARY:
+    <LI>PEN</LI>
+               <UL TYPE="SQUARE">
+                                <LI>BLUE</LI>
+                                <LI>BLACK</LI>
+                               <LI>GREEN</LI>
+              </UL>
+    <LI>PENCIL</LI>
+    <LI>ERASER</LI>
+    <LI>SCALE</LI>
+    <LI>SHARPNER</LI>
+
+</UL>
+
+<DL>
+    <DT>HTML</DT>
+          <DD>HyperText Markup Language</DD>
+          <DD>Used to create websites</DD>
+    <DT>CSS</DT>
+          <DD>Cascading Style Sheets</DD>
+          <DD>Used to style HTML elements</DD>
+</DL>
+
+<img src=C:\Users\LENOVO\Desktop\images\dessert.png>
+<br>
+<CAPTION> FIG.DESERT </CATION>
+
+<br>
+<a href= "https://www.google.com/search?q=goodle+dessert+images">For more such dessert images click here
+</a>
+
+<marquee> <B> SALE </B> </marquee>
+<br>
+
+
+<H3 ALIGN="RIGHT"> Aarohi Mathurkar 
+<br>
+   CS25003</H3>
+</BODY>
+</HTML>
